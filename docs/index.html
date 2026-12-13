@@ -714,6 +714,16 @@ h1{letter-spacing:-.045em;line-height:1.01}
 .hero-chips .icon{color:var(--accent)}
 .hero-actions{margin-top:32px}
 .page-title{letter-spacing:-.04em;line-height:1.05}
+/* categorized stack + photo breathing room */
+.hero-grid{gap:clamp(48px,7vw,96px)}
+.portrait{max-width:460px;margin-left:auto;width:100%}
+.hero-stack{display:grid;gap:10px;margin-top:30px}
+.stack-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.stack-cat{display:inline-flex;align-items:center;gap:6px;min-width:92px;font-size:.74rem;font-weight:700;
+ text-transform:uppercase;letter-spacing:.16em;color:var(--muted)}
+.stack-cat .icon{color:var(--accent)}
+.hero-stack .hero-chips{margin:0}
+@media(max-width:900px){.portrait{margin:0 auto}}
 </style>
 <noscript><style>.page{display:block!important}.page[data-page="ai-chat"],.tabbar,.chat-fab{display:none!important}</style></noscript>
 </head>
@@ -802,13 +812,7 @@ h1{letter-spacing:-.045em;line-height:1.01}
           <h1 tabindex="-1" data-page-heading>Sushant Kumar Pandey</h1>
           <p class="role"><span data-i18n="heroRole">Informatik/Softwaretechnik @ TH Lübeck</span> <span data-i18n="heroRole2">| Backend &amp; Fullstack Developer</span></p>
           <p class="lede" data-i18n-html="heroLede">I build <strong>backend, fullstack &amp; AI systems</strong> — clean APIs, solid databases, shipped with Docker &amp; CI/CD.</p>
-          <ul class="hero-chips" aria-label="Core stack">
-            <li><svg class="icon sm" aria-hidden="true"><use href="#i-server"/></svg>FastAPI</li>
-            <li><svg class="icon sm" aria-hidden="true"><use href="#i-database"/></svg>PostgreSQL</li>
-            <li><svg class="icon sm" aria-hidden="true"><use href="#i-monitor"/></svg>Vue.js</li>
-            <li><svg class="icon sm" aria-hidden="true"><use href="#i-cloud"/></svg>Docker</li>
-            <li><svg class="icon sm" aria-hidden="true"><use href="#i-sparkles"/></svg>AI / LLM</li>
-          </ul>
+          <div class="hero-stack" aria-label="Skills by category"><div class="stack-row"><span class="stack-cat"><svg class="icon sm" aria-hidden="true"><use href="#i-server"/></svg>Backend</span><ul class="hero-chips"><li><svg class="icon sm" aria-hidden="true"><use href="#i-code"/></svg>Python</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-code"/></svg>Java</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-code"/></svg>C</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-code"/></svg>FastAPI</li></ul></div><div class="stack-row"><span class="stack-cat"><svg class="icon sm" aria-hidden="true"><use href="#i-monitor"/></svg>Frontend</span><ul class="hero-chips"><li><svg class="icon sm" aria-hidden="true"><use href="#i-layers"/></svg>Vue.js</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-layers"/></svg>JavaScript</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-layers"/></svg>Tailwind</li></ul></div><div class="stack-row"><span class="stack-cat"><svg class="icon sm" aria-hidden="true"><use href="#i-database"/></svg>Data</span><ul class="hero-chips"><li><svg class="icon sm" aria-hidden="true"><use href="#i-database"/></svg>PostgreSQL</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-database"/></svg>MySQL</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-database"/></svg>DSA</li></ul></div><div class="stack-row"><span class="stack-cat"><svg class="icon sm" aria-hidden="true"><use href="#i-cloud"/></svg>Cloud</span><ul class="hero-chips"><li><svg class="icon sm" aria-hidden="true"><use href="#i-cloud"/></svg>Docker</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-cloud"/></svg>Kubernetes</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-cloud"/></svg>CI/CD</li></ul></div></div>
           <div class="hero-actions">
             <a class="btn" href="#/projects" data-i18n="ctaProjects">View projects</a>
             <a class="btn btn-quiet" href="#/contact" data-i18n="ctaContact">Contact</a>
