@@ -937,7 +937,7 @@ html.js-failed .page[data-page="ai-chat"]{display:none}
           <div class="meta"><span class="cat-chip"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg>AI &amp; LLM</span><span data-i18n="flagship">Flagship project</span></div>
           <h3>Paraphraser / RephraseFluxKI</h3>
           <p class="subtitle">KI-gestützte Textumformulierung</p>
-          <p class="desc">An AI-powered paraphrasing application that rewrites text through an LLM endpoint — from Wikipedia article summaries to free-form input. Built with Python and Streamlit, with FastAPI/Uvicorn services and Pandas/NumPy in the data layer; earlier versions ran Llama 3.3 via an OpenAI-compatible API and Google Gemini, containerised with Docker and delivered through GitLab CI/CD to Kubernetes at TH Lübeck.</p>
+          <p class="desc">Web Technology course project at TH Lübeck (45 commits): enter any topic, the app fetches the Wikipedia summary via the REST API (DE/EN with automatic fallback) and paraphrases it with myLab LLM models (default llama-3.3-70b, OpenAI-compatible) — with model selection, paraphrase strength (temperature 0.5–1.0), live streaming output and .txt downloads of original and paraphrase. Deployed to Kubernetes (Deployment, Service, Ingress with Let’s Encrypt TLS) through a GitLab CI/CD pipeline (prepare → build → deploy → ingress), secrets via Kubernetes Secret.</p>
           <div class="tagrow"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">FastAPI</span><span class="tag">Uvicorn</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">LLM integration</span></div>
           <div class="case">
             <div class="case-grid">
