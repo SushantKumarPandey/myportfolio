@@ -703,6 +703,17 @@ body::before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none
 @keyframes avatarPulse{0%,100%{box-shadow:0 0 0 0 rgba(0,102,204,.45)}50%{box-shadow:0 0 0 6px rgba(0,102,204,0)}}
 @media(prefers-reduced-motion:reduce){.portrait,.portrait::before,.portrait img,.brand img{animation:none}}
 @media print{.portrait{animation:none}.portrait::before,.portrait::after{display:none}}
+/* premium typography & spacing */
+.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.78rem}
+h1{letter-spacing:-.045em;line-height:1.01}
+.hero .role{letter-spacing:-.02em;line-height:1.35;margin-top:26px}
+.hero .lede{margin-top:20px;line-height:1.6;letter-spacing:-.01em;max-width:29rem}
+.hero-chips{display:flex;flex-wrap:wrap;gap:9px;list-style:none;margin:28px 0 0;padding:0}
+.hero-chips li{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;font-size:.86rem;font-weight:600;
+ background:var(--surface);border:1px solid var(--line-soft);box-shadow:var(--shadow-sm);letter-spacing:.01em}
+.hero-chips .icon{color:var(--accent)}
+.hero-actions{margin-top:32px}
+.page-title{letter-spacing:-.04em;line-height:1.05}
 </style>
 <noscript><style>.page{display:block!important}.page[data-page="ai-chat"],.tabbar,.chat-fab{display:none!important}</style></noscript>
 </head>
@@ -790,7 +801,14 @@ body::before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none
           <span class="eyebrow" data-i18n="heroEyebrow">Portfolio · Lübeck, Deutschland</span>
           <h1 tabindex="-1" data-page-heading>Sushant Kumar Pandey</h1>
           <p class="role"><span data-i18n="heroRole">Informatik/Softwaretechnik @ TH Lübeck</span> <span data-i18n="heroRole2">| Backend &amp; Fullstack Developer</span></p>
-          <p class="lede" data-i18n-html="heroLede">I build <strong>backend and fullstack systems and AI apps</strong> — APIs and databases with Python, FastAPI and PostgreSQL, Vue.js frontends, containerised with Docker and shipped through GitLab CI/CD.</p>
+          <p class="lede" data-i18n-html="heroLede">I build <strong>backend, fullstack &amp; AI systems</strong> — clean APIs, solid databases, shipped with Docker &amp; CI/CD.</p>
+          <ul class="hero-chips" aria-label="Core stack">
+            <li><svg class="icon sm" aria-hidden="true"><use href="#i-server"/></svg>FastAPI</li>
+            <li><svg class="icon sm" aria-hidden="true"><use href="#i-database"/></svg>PostgreSQL</li>
+            <li><svg class="icon sm" aria-hidden="true"><use href="#i-monitor"/></svg>Vue.js</li>
+            <li><svg class="icon sm" aria-hidden="true"><use href="#i-cloud"/></svg>Docker</li>
+            <li><svg class="icon sm" aria-hidden="true"><use href="#i-sparkles"/></svg>AI / LLM</li>
+          </ul>
           <div class="hero-actions">
             <a class="btn" href="#/projects" data-i18n="ctaProjects">View projects</a>
             <a class="btn btn-quiet" href="#/contact" data-i18n="ctaContact">Contact</a>
@@ -1515,7 +1533,7 @@ body::before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none
       navSkills:"Skills", navAbout:"About", navContact:"Contact", navChat:"AI Chat",
       heroEyebrow:"Portfolio · Lübeck, Deutschland", heroRole:"Informatik/Softwaretechnik @ TH Lübeck",
       heroRole2:"| Backend & Fullstack Developer",
-      heroLede:"I build <strong>backend and fullstack systems and AI apps</strong> — APIs and databases with Python, FastAPI and PostgreSQL, Vue.js frontends, containerised with Docker and shipped through GitLab CI/CD.",
+      heroLede:"I build <strong>backend, fullstack &amp; AI systems</strong> — clean APIs, solid databases, shipped with Docker &amp; CI/CD.",
       ctaProjects:"View projects", ctaContact:"Contact", ctaCv:"Download CV (PDF)", ctaChat:"Try the AI chat",
       glanceLocation:"Location", glanceEducation:"Education", glanceLanguages:"Languages", glanceFocus:"Focus",
       tileAiEyebrow:"AI Chat · runs 100% locally", tileAiTitle:"Ask about my work — or generate artwork.",
@@ -1561,7 +1579,7 @@ body::before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none
       navSkills:"Skills", navAbout:"Über mich", navContact:"Kontakt", navChat:"AI Chat",
       heroEyebrow:"Portfolio · Lübeck, Deutschland", heroRole:"Informatik/Softwaretechnik @ TH Lübeck",
       heroRole2:"| Backend- & Fullstack-Entwickler",
-      heroLede:"Ich baue <strong>Backend- und Fullstack-Systeme sowie KI-Apps</strong> — APIs und Datenbanken mit Python, FastAPI und PostgreSQL, Vue.js-Frontends, containerisiert mit Docker und ausgeliefert über GitLab CI/CD.",
+      heroLede:"Ich baue <strong>Backend-, Fullstack- &amp; KI-Systeme</strong> — saubere APIs, solide Datenbanken, ausgeliefert mit Docker &amp; CI/CD.",
       ctaProjects:"Projekte ansehen", ctaContact:"Kontakt", ctaCv:"CV herunterladen (PDF)", ctaChat:"AI Chat testen",
       glanceLocation:"Standort", glanceEducation:"Ausbildung", glanceLanguages:"Sprachen", glanceFocus:"Schwerpunkt",
       tileAiEyebrow:"AI Chat · läuft zu 100% lokal", tileAiTitle:"Fragen zu meiner Arbeit — oder Kunst generieren.",
