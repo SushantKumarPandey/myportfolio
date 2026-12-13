@@ -1,4 +1,4 @@
-import { createRouter, createWebHistory } from 'vue-router'
+import { createRouter, createWebHashHistory } from 'vue-router'
 import HomeView from './views/HomeView.vue'
 import ProjectsView from './views/ProjectsView.vue'
 import ExperienceView from './views/ExperienceView.vue'
@@ -6,7 +6,7 @@ import SkillsView from './views/SkillsView.vue'
 import AiChatView from './views/AiChatView.vue'
 import ContactView from './views/ContactView.vue'
 export default createRouter({
-  history: createWebHistory(),
+  history: createWebHashHistory(),
   routes: [
     { path: '/', component: HomeView },
     { path: '/projects', component: ProjectsView },
