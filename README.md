@@ -1,49 +1,40 @@
-# 👨‍💻 Sushant Kumar Pandey | Portfolio
+# Portfolio Fullstack — Sushant Kumar Pandey
 
----Just downlod or clone the repository,then install requirements and go live vscode ..
+Production-style fullstack portfolio: Vue.js + TypeScript + Vite + Tailwind CSS frontend,
+FastAPI + SQLAlchemy + Alembic + PostgreSQL backend, Docker Compose for local development.
 
-## 🎉 Welcome to My Portfolio!
+## Architecture
+```
+Browser
+  │  HTTPS
+  ▼
+Frontend (Vue 3 + TypeScript + Vite + Tailwind CSS, Pinia)
+  components/ views/ stores/ services/ data/
+  │  REST /api/*  (Vite proxy in dev, reverse proxy in prod)
+  ▼
+Backend (FastAPI + Pydantic)
+  api/ (routers) → services/ (business logic) → db/ (SQLAlchemy session)
+  models/ (ORM)  schemas/ (request/response DTOs)  core/ (config, security)
+  │
+  ▼
+PostgreSQL (projects, experience, skills, chat_messages, contact_requests)
+```
+AI chat: local retrieval over seeded portfolio data (no external API key, no hallucinated facts).
+A real LLM/image provider can later be added behind `backend/app/services/chat_service.py`
+with keys only in backend environment variables — never in the frontend.
 
-Hello! I’m **Sushant Kumar Pandey**, a Computer Science student at the Technical University of Lübeck, Germany. Explore my journey in technology, creativity, and problem-solving!
+## Run locally
+```bash
+cp .env.example .env
+docker compose up --build
+# Frontend http://localhost:5173   Backend http://localhost:8000/docs
+```
+Without Docker: backend `uvicorn app.main:app --reload` (needs PostgreSQL or set
+DATABASE_URL to sqlite for a quick smoke test), frontend `npm install && npm run dev`.
 
----
+## Database
+Alembic migrations in `backend/alembic/`. Seed confirmed profile data:
+`python -m app.db.seed` (idempotent).
 
-### 👋 About Me
-
-- **🌏 Background:**  
-  Originally from Nepal 🇳🇵, I moved to Germany 🇩🇪 to expand my horizons in computer science. I completed my preparatory course at Hochschule Zittau/Görlitz and am now immersed in my Bachelor’s studies at Lübeck.
-
-- **💻 Tech Enthusiast:**  
-  Passionate about coding in **C++**, **Java**, **JavaScript**, **HTML**, and **CSS**. Always eager to learn new languages, frameworks, and tools.
-
-- **🎨 Creative Spirit:**  
-  When not coding, you’ll find me behind a camera 📷, writing stories ✍️, or brewing a fresh cup of coffee ☕️ to spark new ideas!
-
----
-
-### 🚀 What to Expect
-
-- **📂 Projects:**  
-  Dive into the projects I’ve built—demonstrating my problem-solving skills, technical prowess, and love for programming.
-
-- **🛠️ Skills:**  
-  - **Languages:** C/C++, Java, JavaScript, HTML, CSS, and more.
-  - **Expertise:** Writing clean, efficient code. Exploring and adapting to new tech trends.
-
----
-
-### 📬 Contact Me
-
-Have an exciting project or opportunity? Let’s connect!
-
-- **✉️ Email:** [Sushantkumarpandey07@gmail.com](mailto:Sushantkumarpandey07@gmail.com)
-- **📱 Phone:** +49 (0) 1635155244
-
----
-
-Feel free to browse through the sections and discover what I’ve been working on.  
-Let’s build something amazing together! 🚀
-
----
-
-<sub>Made with by Sushant Kumar Pandey</sub>
+## Tests
+`cd backend && pytest`
