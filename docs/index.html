@@ -724,6 +724,14 @@ h1{letter-spacing:-.045em;line-height:1.01}
 .stack-cat .icon{color:var(--accent)}
 .hero-stack .hero-chips{margin:0}
 @media(max-width:900px){.portrait{margin:0 auto}}
+/* hero balance: name size, alignment, rhythm */
+.hero h1{font-size:clamp(2.6rem,5.2vw,4.1rem);line-height:1.04;letter-spacing:-.04em}
+.h1-line{display:block;background:linear-gradient(92deg,var(--ink) 20%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .role{font-size:clamp(1.05rem,1.7vw,1.28rem);margin-top:22px}
+.hero .lede{font-size:clamp(1rem,1.5vw,1.14rem);margin-top:14px}
+.hero-stack{gap:8px;margin-top:24px}
+.hero-actions{margin-top:26px}
+.portrait img{height:min(520px,66vh)}
 </style>
 <noscript><style>.page{display:block!important}.page[data-page="ai-chat"],.tabbar,.chat-fab{display:none!important}</style></noscript>
 </head>
@@ -809,7 +817,7 @@ h1{letter-spacing:-.045em;line-height:1.01}
       <div class="hero-grid">
         <div>
           <span class="eyebrow" data-i18n="heroEyebrow">Portfolio · Lübeck, Deutschland</span>
-          <h1 tabindex="-1" data-page-heading>Sushant Kumar Pandey</h1>
+          <h1 tabindex="-1" data-page-heading>Sushant Kumar <span class="h1-line">Pandey</span></h1>
           <p class="role"><span data-i18n="heroRole">Informatik/Softwaretechnik @ TH Lübeck</span> <span data-i18n="heroRole2">| Backend &amp; Fullstack Developer</span></p>
           <p class="lede" data-i18n-html="heroLede">I build <strong>backend, fullstack &amp; AI systems</strong> — clean APIs, solid databases, shipped with Docker &amp; CI/CD.</p>
           <div class="hero-stack" aria-label="Skills by category"><div class="stack-row"><span class="stack-cat"><svg class="icon sm" aria-hidden="true"><use href="#i-server"/></svg>Backend</span><ul class="hero-chips"><li><svg class="icon sm" aria-hidden="true"><use href="#i-code"/></svg>Python</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-code"/></svg>Java</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-code"/></svg>C</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-code"/></svg>FastAPI</li></ul></div><div class="stack-row"><span class="stack-cat"><svg class="icon sm" aria-hidden="true"><use href="#i-monitor"/></svg>Frontend</span><ul class="hero-chips"><li><svg class="icon sm" aria-hidden="true"><use href="#i-layers"/></svg>Vue.js</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-layers"/></svg>JavaScript</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-layers"/></svg>Tailwind</li></ul></div><div class="stack-row"><span class="stack-cat"><svg class="icon sm" aria-hidden="true"><use href="#i-database"/></svg>Data</span><ul class="hero-chips"><li><svg class="icon sm" aria-hidden="true"><use href="#i-database"/></svg>PostgreSQL</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-database"/></svg>MySQL</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-database"/></svg>DSA</li></ul></div><div class="stack-row"><span class="stack-cat"><svg class="icon sm" aria-hidden="true"><use href="#i-cloud"/></svg>Cloud</span><ul class="hero-chips"><li><svg class="icon sm" aria-hidden="true"><use href="#i-cloud"/></svg>Docker</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-cloud"/></svg>Kubernetes</li><li><svg class="icon sm" aria-hidden="true"><use href="#i-cloud"/></svg>CI/CD</li></ul></div></div>
