@@ -760,6 +760,8 @@ h1{letter-spacing:-.045em;line-height:1.01}
  .chat-fab{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
  .wa-fab{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 }
+.wa-float{bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+@media(max-width:860px){.wa-float{bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}
 </style>
 <noscript><style>.page{display:block!important}.page[data-page="ai-chat"],.tabbar,.chat-fab{display:none!important}</style></noscript>
 </head>
@@ -2965,7 +2967,7 @@ h1{letter-spacing:-.045em;line-height:1.01}
 
 })();
 </script>
-<a href="https://wa.me/491635155244" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp: +49 163 5155244" style="position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.35)"><svg width="30" height="30" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+<a href="https://wa.me/491635155244" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp: +49 163 5155244" class="wa-float" style="position:fixed;left:16px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.35)"><svg width="30" height="30" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
 <script>
 (function(){var c=document.getElementById('petals');if(!c||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var x=c.getContext('2d'),W,H,ps=[],mx=.5,my=.5;
