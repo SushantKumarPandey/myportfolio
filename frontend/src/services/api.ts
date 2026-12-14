@@ -5,7 +5,7 @@ export interface Project { id: number; slug: string; title: string; description:
 // When VITE_API_BASE_URL points to the deployed FastAPI service, live data wins.
 const fallbackProjects: Project[] = [
   { id: 1, slug: 'echodash', title: 'EchoDash', description: 'Backend API for an AI-powered ultrasound dashboard at EchoScout GmbH: studies, recordings and file uploads.', tech_stack: ['FastAPI', 'Python', 'PostgreSQL', 'MinIO', 'Docker Compose', 'Alembic', 'Vue.js', 'Vite', 'Pinia'] },
-  { id: 2, slug: 'paraphraser-rephrasefluxki', title: 'Paraphraser / RephraseFluxKI', description: 'AI-powered paraphrasing application using an LLM endpoint.', tech_stack: ['Python', 'Streamlit', 'FastAPI', 'Uvicorn', 'Pandas', 'NumPy', 'LLM integration'] },
+  { id: 2, slug: 'wikipedia-paraphraser', title: 'Wikipedia Paraphraser', description: 'TH Lübeck Web Technology project: fetches Wikipedia summaries via the REST API (DE/EN) and paraphrases them with an LLM endpoint.', tech_stack: ['Python', 'Streamlit', 'FastAPI', 'Uvicorn', 'Pandas', 'NumPy', 'LLM integration'] },
   { id: 3, slug: 'fin-learn', title: 'Fin Learn', description: 'Desktop application designed to teach cryptocurrency-related concepts.', tech_stack: ['Python', 'PyQt6', 'Qt Designer'] },
 ]
 
@@ -16,14 +16,14 @@ function localChat(message: string): { answer: string; sources: string[] } {
   if (q.includes('skill') || q.includes('stack') || q.includes('technolog'))
     return { answer: 'Core stack: Python, Java, C, JavaScript, TypeScript, SQL; FastAPI, Django, Streamlit; Vue.js, React, Vite, Tailwind CSS; PostgreSQL, MySQL, MinIO; Docker, GitLab CI/CD, Kubernetes, Git, Linux; pytest.', sources: ['Skills'] }
   if (q.includes('erfahrung') || q.includes('experience') || q.includes('lime') || q.includes('meyer'))
-    return { answer: 'Experience: EchoScout GmbH (EchoDash Praktikum, 2026), IT Product Management at Lime Hamburg (Jun 2025–Jul 2026), ERP-Datenmanagement at H. F. Meyer Maschinenbau (Sep 2024–May 2025), Usability Engineering at TH Lübeck, and Studentische Hilfskraft.', sources: ['Experience'] }
+    return { answer: 'Experience: EchoScout GmbH (EchoDash Praktikum, 2026), Studentenjob at Lime, Hamburg via Job&Talent / Franz & Wach (Jun 2025–Jul 2026), Werkstudent IT-Produktmanagement at H. F. Meyer Maschinenbau, Neustadt (Sep 2024–May 2025), Usability Engineering at TH Lübeck, and Studentische Hilfskraft.', sources: ['Experience'] }
   if (q.includes('kontakt') || q.includes('contact') || q.includes('email') || q.includes('e-mail'))
     return { answer: 'Contact: sushantkumarpandey07@gmail.com · GitHub https://github.com/SushantKumarPandey · LinkedIn https://www.linkedin.com/in/sushant-kumar-pandey-62ba1a307', sources: ['Contact'] }
   if (q.includes('fin learn') || q.includes('crypto'))
     return { answer: 'Fin Learn is a Python/PyQt6 desktop application designed to teach cryptocurrency-related concepts.', sources: ['Fin Learn'] }
   if (q.includes('paraphras') || q.includes('rephrase'))
-    return { answer: 'Paraphraser / RephraseFluxKI is an AI-powered paraphrasing application (Python, Streamlit, FastAPI, Uvicorn, Pandas, NumPy, LLM integration).', sources: ['Paraphraser / RephraseFluxKI'] }
-  return { answer: 'I can answer questions about Sushant Kumar Pandey, Informatik/Softwaretechnik student at TH Lübeck — his projects (EchoDash, Paraphraser/RephraseFluxKI, Fin Learn), skills and experience. Try asking about EchoDash.', sources: ['Profile'] }
+    return { answer: 'Wikipedia Paraphraser is a TH Lübeck Web Technology project that paraphrases Wikipedia summaries with an LLM endpoint (Python, Streamlit, FastAPI, Uvicorn, Pandas, NumPy, LLM integration).', sources: ['Wikipedia Paraphraser'] }
+  return { answer: 'I can answer questions about Sushant Kumar Pandey, Informatik/Softwaretechnik student at TH Lübeck — his projects (EchoDash, Wikipedia Paraphraser, Fin Learn), skills and experience. Try asking about EchoDash.', sources: ['Profile'] }
 }
 
 export async function fetchProjects(): Promise<Project[]> {

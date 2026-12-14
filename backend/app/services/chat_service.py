@@ -42,7 +42,7 @@ def answer(db: Session, message: str, session_id: str) -> tuple[str, list[str]]:
         sources = [c[1] for c in top]
     else:
         reply = ("Dazu habe ich keine bestätigten Angaben. Fragen Sie mich zu EchoDash, "
-                 "Paraphraser/RephraseFluxKI, Fin Learn, Skills oder Erfahrung. "
+                 "Wikipedia Paraphraser, Fin Learn, Skills oder Erfahrung. "
                  "Kontakt: sushantkumarpandey07@gmail.com")
         sources = []
     db.add_all([
