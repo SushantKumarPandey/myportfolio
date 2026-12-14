@@ -1,40 +1,32 @@
-# Portfolio Fullstack — Sushant Kumar Pandey
+# Sushant Kumar Pandey — Portfolio
 
-Production-style fullstack portfolio: Vue.js + TypeScript + Vite + Tailwind CSS frontend,
-FastAPI + SQLAlchemy + Alembic + PostgreSQL backend, Docker Compose for local development.
+Live: https://sushantkumarpandey.github.io/myportfolio/
 
-## Architecture
+Personal portfolio of Sushant Kumar Pandey, Informatik (B.Sc.) student at
+Technische Hochschule Lübeck — fullstack developer (Python/FastAPI, Vue.js/TypeScript).
+
+## Structure
+
 ```
-Browser
-  │  HTTPS
-  ▼
-Frontend (Vue 3 + TypeScript + Vite + Tailwind CSS, Pinia)
-  components/ views/ stores/ services/ data/
-  │  REST /api/*  (Vite proxy in dev, reverse proxy in prod)
-  ▼
-Backend (FastAPI + Pydantic)
-  api/ (routers) → services/ (business logic) → db/ (SQLAlchemy session)
-  models/ (ORM)  schemas/ (request/response DTOs)  core/ (config, security)
-  │
-  ▼
-PostgreSQL (projects, experience, skills, chat_messages, contact_requests)
+docs/       Live site served by GitHub Pages (static export, self-contained)
+frontend/   Vue 3 + TypeScript + Vite + Tailwind CSS app (in progress)
+backend/    FastAPI + SQLAlchemy + Alembic + PostgreSQL API (in progress)
+docker-compose.yml   Local fullstack stack (frontend, backend, PostgreSQL)
 ```
-AI chat: local retrieval over seeded portfolio data (no external API key, no hallucinated facts).
-A real LLM/image provider can later be added behind `backend/app/services/chat_service.py`
-with keys only in backend environment variables — never in the frontend.
 
-## Run locally
+## Projects shown
+
+- **EchoDash** — ultrasound imaging software with EchoScout GmbH (FastAPI, PostgreSQL, MinIO, Vue.js)
+- **Wikipedia Paraphraser** — LLM paraphrasing app (Streamlit, FastAPI, Docker, Kubernetes)
+- **Fin Learn** — desktop app teaching cryptocurrency concepts (Python, PyQt6)
+
+## Run locally (fullstack scaffold)
+
 ```bash
-cp .env.example .env
 docker compose up --build
-# Frontend http://localhost:5173   Backend http://localhost:8000/docs
+# frontend http://localhost:5173 · backend http://localhost:8000/health
 ```
-Without Docker: backend `uvicorn app.main:app --reload` (needs PostgreSQL or set
-DATABASE_URL to sqlite for a quick smoke test), frontend `npm install && npm run dev`.
 
-## Database
-Alembic migrations in `backend/alembic/`. Seed confirmed profile data:
-`python -m app.db.seed` (idempotent).
+## Contact
 
-## Tests
-`cd backend && pytest`
+sushantkumarpandey07@gmail.com · Lübeck, Deutschland
