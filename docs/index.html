@@ -732,6 +732,34 @@ h1{letter-spacing:-.045em;line-height:1.01}
 .hero-stack{gap:8px;margin-top:24px}
 .hero-actions{margin-top:26px}
 .portrait img{height:min(520px,66vh)}
+/* device styles: laptop vs mobile/Android separate */
+@media(min-width:1024px){
+ .wrap{max-width:1180px}
+ .hero{padding-top:72px}
+ .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center}
+ .stack-row{flex-wrap:nowrap}
+}
+@media(max-width:640px){
+ .wrap{padding-left:20px;padding-right:20px}
+ .hero{padding-top:34px}
+ .hero-grid{gap:30px}
+ .hero h1{font-size:2.55rem;line-height:1.05}
+ .hero .role{font-size:1.02rem}
+ .hero .lede{font-size:1rem}
+ .stack-row{gap:8px}
+ .stack-cat{min-width:78px;font-size:.68rem}
+ .hero-chips{flex-wrap:wrap;overflow:visible}
+ .hero-chips li{padding:6px 10px;font-size:.76rem}
+ .hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .hero-actions .btn{width:100%;min-height:50px}
+ .portrait{max-width:100%}
+ .portrait img{height:auto;min-height:0;aspect-ratio:4/4.6}
+ .page-head{padding-top:36px}
+ .page-title{font-size:2rem}
+ body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+ .chat-fab{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+ .wa-fab{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+}
 </style>
 <noscript><style>.page{display:block!important}.page[data-page="ai-chat"],.tabbar,.chat-fab{display:none!important}</style></noscript>
 </head>
