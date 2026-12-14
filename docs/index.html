@@ -762,6 +762,14 @@ h1{letter-spacing:-.045em;line-height:1.01}
 }
 .wa-float{bottom:calc(16px + env(safe-area-inset-bottom,0px))}
 @media(max-width:860px){.wa-float{bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}
+/* mobile hero: essential only, skills live on Skills page */
+@media(max-width:640px){
+ .hero-stack{display:none}
+ .hero .lede{max-width:100%}
+ .wa-float,.chat-fab{display:none!important}
+ .hero-actions{margin-top:24px}
+ .portrait{margin-top:6px}
+}
 </style>
 <noscript><style>.page{display:block!important}.page[data-page="ai-chat"],.tabbar,.chat-fab{display:none!important}</style></noscript>
 </head>
